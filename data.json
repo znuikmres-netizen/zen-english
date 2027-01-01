@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T22:22:10.111Z",
-  "totalWords": 479,
+  "lastUpdated": "2027-01-01T22:29:29.799Z",
+  "totalWords": 481,
   "totalSlangs": 30,
   "totalQuotes": 30,
   "totalTedSlugs": 161,
@@ -11363,6 +11363,44 @@
       "example": "This is an example of using \"phone\" in a sentence.",
       "exampleZh": "",
       "phonetic": "/fəʊ̯n/"
+    },
+    {
+      "word": "iframe",
+      "pos": "n.",
+      "meaning": "iframe：（網際網路）網頁中可以作為第二個獨立頁面或資源容器的部分。",
+      "definition": "(Internet) A section of a web page that can act as the container for a second separate page or resource.",
+      "tenses": [
+        {
+          "label": "單數",
+          "en": "iframe"
+        },
+        {
+          "label": "複數",
+          "en": "iframes"
+        }
+      ],
+      "example": "This is an example of using \"iframe\" in a sentence.",
+      "exampleZh": "",
+      "phonetic": ""
+    },
+    {
+      "word": "https",
+      "pos": "proper noun",
+      "meaning": "https： （網際網路，在網址中）HTTPS 的替代大小寫形式。",
+      "definition": "(Internet, in addresses) Alternative letter-case form of HTTPS.",
+      "tenses": [
+        {
+          "label": "單數",
+          "en": "https"
+        },
+        {
+          "label": "複數",
+          "en": "httpses"
+        }
+      ],
+      "example": "This is an example of using \"https\" in a sentence.",
+      "exampleZh": "",
+      "phonetic": ""
     }
   ],
   "slangs": [
